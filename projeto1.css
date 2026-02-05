@@ -1,0 +1,28 @@
+.galeria{
+    margin: 2rem;
+    height: 40em;
+    gap: 0.5em;
+    display: flex;
+}
+
+.galeria div{
+    flex: 1;
+    background-size: cover;
+    background-position: center top;
+    transition: all 1s cubic-bezier(.17,.67,.85,.55);
+}
+
+.galeria div:hover{
+    flex: 5;
+   
+}
+
+.galeria:hover div:not(:hover){
+
+    filter: grayscale(100%);
+    filter: blur(100);
+}
+
+/* body{
+    cursor: url(./11zon_pngtree-the-letter-j-with-bold-colors-and-a-splash-effect-png-image_17313765.cur), auto;
+} */
